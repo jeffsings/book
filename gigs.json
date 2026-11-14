@@ -1,61 +1,6 @@
 {
-  "generated" : "Oct 17, 2026 at 11:33 PM",
+  "generated" : "Nov 14, 2026 at 9:09 AM",
   "gigs" : [
-    {
-      "date" : "2026-10-23",
-      "dayOfWeek" : "Friday",
-      "endTime" : "10 PM",
-      "eventName" : "Peddlers Paradise Monroe",
-      "isPrivate" : false,
-      "startTime" : "7 PM",
-      "venueAddress" : "105 W Franklin St, Monroe, NC  28112, United States",
-      "venueCity" : "Monroe",
-      "venueName" : "Peddlers Paradise Monroe"
-    },
-    {
-      "date" : "2026-10-24",
-      "dayOfWeek" : "Saturday",
-      "endTime" : "3:30 PM",
-      "eventName" : "Private party Waxhaw Cresswind",
-      "isPrivate" : false,
-      "startTime" : "12:30 PM",
-      "venueAddress" : "4006 Cresswind Blvd\t Monroe, NC 28110",
-      "venueCity" : "Monroe",
-      "venueName" : "Private party Waxhaw Cresswind"
-    },
-    {
-      "date" : "2026-10-30",
-      "dayOfWeek" : "Friday",
-      "endTime" : "8:30 PM",
-      "eventName" : "The Divide Golf Club",
-      "isPrivate" : false,
-      "startTime" : "5:30 PM",
-      "venueAddress" : "6803 Stevens Mill Rd, Matthews, NC 28104, United States",
-      "venueCity" : "Matthews",
-      "venueName" : "The Divide Golf Club"
-    },
-    {
-      "date" : "2026-11-06",
-      "dayOfWeek" : "Friday",
-      "endTime" : "10 PM",
-      "eventName" : "Local Logic",
-      "isPrivate" : false,
-      "startTime" : "7 PM",
-      "venueAddress" : "121 S Main St, Mount Holly, NC  28120, United States",
-      "venueCity" : "Mount Holly",
-      "venueName" : "Local Logic"
-    },
-    {
-      "date" : "2026-11-07",
-      "dayOfWeek" : "Saturday",
-      "endTime" : "9 PM",
-      "eventName" : "Southern Range",
-      "isPrivate" : false,
-      "startTime" : "6 PM",
-      "venueAddress" : "Southern Range Brewing\n151 S Stewart St, Monroe, NC  28112, United States",
-      "venueCity" : "",
-      "venueName" : "Southern Range"
-    },
     {
       "date" : "2026-11-19",
       "dayOfWeek" : "Thursday",
@@ -90,6 +35,28 @@
       "venueName" : "Americana Beer Company"
     },
     {
+      "date" : "2026-12-04",
+      "dayOfWeek" : "Friday",
+      "endTime" : "10 PM",
+      "eventName" : "Treehouse Vineyards",
+      "isPrivate" : false,
+      "startTime" : "7 PM",
+      "venueAddress" : "301 Bay St, Monroe, NC  28112, United States",
+      "venueCity" : "Monroe",
+      "venueName" : "Treehouse Vineyards"
+    },
+    {
+      "date" : "2026-12-05",
+      "dayOfWeek" : "Saturday",
+      "endTime" : "1:30 PM",
+      "eventName" : "The Union Exchange",
+      "isPrivate" : false,
+      "startTime" : "10:30 AM",
+      "venueAddress" : "2022 New Town Rd, Monroe, NC  28110, United States",
+      "venueCity" : "Monroe",
+      "venueName" : "The Union Exchange"
+    },
+    {
       "date" : "2026-12-05",
       "dayOfWeek" : "Saturday",
       "endTime" : "9 PM",
@@ -99,6 +66,72 @@
       "venueAddress" : "",
       "venueCity" : "",
       "venueName" : "Grace Chesney Powers party"
+    },
+    {
+      "date" : "2026-12-06",
+      "dayOfWeek" : "Sunday",
+      "endTime" : "6 PM",
+      "eventName" : "The Union Exchange",
+      "isPrivate" : false,
+      "startTime" : "3 PM",
+      "venueAddress" : "2022 New Town Rd, Monroe, NC  28110, United States",
+      "venueCity" : "Monroe",
+      "venueName" : "The Union Exchange"
+    },
+    {
+      "date" : "2026-12-10",
+      "dayOfWeek" : "Thursday",
+      "endTime" : "9:30 PM",
+      "eventName" : "The Union Exchange",
+      "isPrivate" : false,
+      "startTime" : "6:30 PM",
+      "venueAddress" : "2022 New Town Rd, Monroe, NC  28110, United States",
+      "venueCity" : "Monroe",
+      "venueName" : "The Union Exchange"
+    },
+    {
+      "date" : "2026-12-11",
+      "dayOfWeek" : "Friday",
+      "endTime" : "9:30 PM",
+      "eventName" : "The Union Exchange",
+      "isPrivate" : false,
+      "startTime" : "6:30 PM",
+      "venueAddress" : "2022 New Town Rd, Monroe, NC  28110, United States",
+      "venueCity" : "Monroe",
+      "venueName" : "The Union Exchange"
+    },
+    {
+      "date" : "2026-12-12",
+      "dayOfWeek" : "Saturday",
+      "endTime" : "1:30 PM",
+      "eventName" : "The Union Exchange",
+      "isPrivate" : false,
+      "startTime" : "10:30 AM",
+      "venueAddress" : "2022 New Town Rd, Monroe, NC  28110, United States",
+      "venueCity" : "Monroe",
+      "venueName" : "The Union Exchange"
+    },
+    {
+      "date" : "2026-12-13",
+      "dayOfWeek" : "Sunday",
+      "endTime" : "1:30 PM",
+      "eventName" : "The Union Exchange",
+      "isPrivate" : false,
+      "startTime" : "10:30 AM",
+      "venueAddress" : "2022 New Town Rd, Monroe, NC  28110, United States",
+      "venueCity" : "Monroe",
+      "venueName" : "The Union Exchange"
+    },
+    {
+      "date" : "2026-12-13",
+      "dayOfWeek" : "Sunday",
+      "endTime" : "6 PM",
+      "eventName" : "The Union Exchange",
+      "isPrivate" : false,
+      "startTime" : "3 PM",
+      "venueAddress" : "2022 New Town Rd, Monroe, NC  28110, United States",
+      "venueCity" : "Monroe",
+      "venueName" : "The Union Exchange"
     },
     {
       "date" : "2026-12-17",
@@ -114,6 +147,17 @@
     {
       "date" : "2026-12-18",
       "dayOfWeek" : "Friday",
+      "endTime" : "10 PM",
+      "eventName" : "Treehouse Vineyards",
+      "isPrivate" : false,
+      "startTime" : "7 PM",
+      "venueAddress" : "301 Bay St, Monroe, NC  28112, United States",
+      "venueCity" : "Monroe",
+      "venueName" : "Treehouse Vineyards"
+    },
+    {
+      "date" : "2026-12-18",
+      "dayOfWeek" : "Friday",
       "endTime" : "5 PM",
       "eventName" : "Charlotte Country Club",
       "isPrivate" : false,
@@ -123,8 +167,118 @@
       "venueName" : "Charlotte Country Club"
     },
     {
+      "date" : "2026-12-20",
+      "dayOfWeek" : "Sunday",
+      "endTime" : "1:30 PM",
+      "eventName" : "The Union Exchange",
+      "isPrivate" : false,
+      "startTime" : "10:30 AM",
+      "venueAddress" : "2022 New Town Rd, Monroe, NC  28110, United States",
+      "venueCity" : "Monroe",
+      "venueName" : "The Union Exchange"
+    },
+    {
+      "date" : "2026-12-20",
+      "dayOfWeek" : "Sunday",
+      "endTime" : "6 PM",
+      "eventName" : "The Union Exchange",
+      "isPrivate" : false,
+      "startTime" : "3 PM",
+      "venueAddress" : "2022 New Town Rd, Monroe, NC  28110, United States",
+      "venueCity" : "Monroe",
+      "venueName" : "The Union Exchange"
+    },
+    {
+      "date" : "2026-12-23",
+      "dayOfWeek" : "Wednesday",
+      "endTime" : "2 PM",
+      "eventName" : "Charlotte Country Club",
+      "isPrivate" : false,
+      "startTime" : "11 AM",
+      "venueAddress" : "2465 Mecklenburg Ave, Charlotte, NC  28205, United States",
+      "venueCity" : "Charlotte",
+      "venueName" : "Charlotte Country Club"
+    },
+    {
       "date" : "2027-03-06",
       "dayOfWeek" : "Saturday",
+      "endTime" : "9 PM",
+      "eventName" : "Americana Beer Company",
+      "isPrivate" : false,
+      "startTime" : "6 PM",
+      "venueAddress" : "222 N Main St, Monroe, NC  28112, United States",
+      "venueCity" : "Monroe",
+      "venueName" : "Americana Beer Company"
+    },
+    {
+      "date" : "2027-04-24",
+      "dayOfWeek" : "Saturday",
+      "endTime" : "10 PM",
+      "eventName" : "Local Logic Mount Holly",
+      "isPrivate" : false,
+      "startTime" : "7 PM",
+      "venueAddress" : "121 S Main St, Mount Holly, NC  28120, United States",
+      "venueCity" : "Mount Holly",
+      "venueName" : "Local Logic Mount Holly"
+    },
+    {
+      "date" : "2027-05-08",
+      "dayOfWeek" : "Saturday",
+      "endTime" : "9 PM",
+      "eventName" : "Americana Beer Company",
+      "isPrivate" : false,
+      "startTime" : "6 PM",
+      "venueAddress" : "222 N Main St, Monroe, NC  28112, United States",
+      "venueCity" : "Monroe",
+      "venueName" : "Americana Beer Company"
+    },
+    {
+      "date" : "2027-06-25",
+      "dayOfWeek" : "Friday",
+      "endTime" : "10 PM",
+      "eventName" : "Local Logic Mount Holly",
+      "isPrivate" : false,
+      "startTime" : "7 PM",
+      "venueAddress" : "121 S Main St, Mount Holly, NC  28120, United States",
+      "venueCity" : "Mount Holly",
+      "venueName" : "Local Logic Mount Holly"
+    },
+    {
+      "date" : "2027-07-31",
+      "dayOfWeek" : "Saturday",
+      "endTime" : "9 PM",
+      "eventName" : "Local Logic",
+      "isPrivate" : false,
+      "startTime" : "6 PM",
+      "venueAddress" : "128 S Main St, Monroe, NC  28112, United States",
+      "venueCity" : "Monroe",
+      "venueName" : "Local Logic"
+    },
+    {
+      "date" : "2027-08-06",
+      "dayOfWeek" : "Friday",
+      "endTime" : "9 PM",
+      "eventName" : "Southern Range Brewing",
+      "isPrivate" : false,
+      "startTime" : "6 PM",
+      "venueAddress" : "151 S Stewart St, Monroe",
+      "venueCity" : "Monroe",
+      "venueName" : "Southern Range Brewing"
+    },
+    {
+      "date" : "2027-08-27",
+      "dayOfWeek" : "Friday",
+      "endTime" : "10 PM",
+      "eventName" : "Local Logic Mount Holly",
+      "isPrivate" : false,
+      "startTime" : "7 PM",
+      "venueAddress" : "121 S Main St, Mount Holly, NC  28120, United States",
+      "venueCity" : "Mount Holly",
+      "venueName" : "Local Logic Mount Holly"
+    },
+    {
+      "date" : "2027-09-17",
+      "dayOfWeek" : "Friday",
       "endTime" : "9 PM",
       "eventName" : "Americana Beer Company",
       "isPrivate" : false,
@@ -143,6 +297,28 @@
       "venueAddress" : "",
       "venueCity" : "",
       "venueName" : "Murphy rehearsal"
+    },
+    {
+      "date" : "2027-11-19",
+      "dayOfWeek" : "Friday",
+      "endTime" : "9 PM",
+      "eventName" : "Southern Range Brewing",
+      "isPrivate" : false,
+      "startTime" : "6 PM",
+      "venueAddress" : "151 S Stewart St, Monroe",
+      "venueCity" : "Monroe",
+      "venueName" : "Southern Range Brewing"
+    },
+    {
+      "date" : "2027-12-04",
+      "dayOfWeek" : "Saturday",
+      "endTime" : "10 PM",
+      "eventName" : "Local Logic Mount Holly",
+      "isPrivate" : false,
+      "startTime" : "7 PM",
+      "venueAddress" : "121 S Main St, Mount Holly, NC  28120, United States",
+      "venueCity" : "Mount Holly",
+      "venueName" : "Local Logic Mount Holly"
     }
   ]
 }
