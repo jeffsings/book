@@ -1,5 +1,5 @@
 {
-  "generated" : "Nov 22, 2026 at 7:41 AM",
+  "generated" : "Nov 22, 2026 at 12:52 PM",
   "gigs" : [
     {
       "date" : "2026-11-27",
@@ -38,8 +38,8 @@
       "date" : "2026-12-05",
       "dayOfWeek" : "Saturday",
       "endTime" : "9 PM",
-      "eventName" : "Grace Chesney Powers party",
-      "isPrivate" : false,
+      "eventName" : "Private Event",
+      "isPrivate" : true,
       "startTime" : "5 PM",
       "venueAddress" : "",
       "venueCity" : "",
@@ -48,10 +48,10 @@
     {
       "date" : "2026-12-06",
       "dayOfWeek" : "Sunday",
-      "endTime" : "1:30 PM",
+      "endTime" : "6 PM",
       "eventName" : "The Union Exchange",
       "isPrivate" : false,
-      "startTime" : "10:30 AM",
+      "startTime" : "3 PM",
       "venueAddress" : "2022 New Town Rd, Monroe, NC  28110, United States",
       "venueCity" : "Monroe",
       "venueName" : "The Union Exchange"
@@ -59,10 +59,10 @@
     {
       "date" : "2026-12-06",
       "dayOfWeek" : "Sunday",
-      "endTime" : "6 PM",
+      "endTime" : "1:30 PM",
       "eventName" : "The Union Exchange",
       "isPrivate" : false,
-      "startTime" : "3 PM",
+      "startTime" : "10:30 AM",
       "venueAddress" : "2022 New Town Rd, Monroe, NC  28110, United States",
       "venueCity" : "Monroe",
       "venueName" : "The Union Exchange"
@@ -81,10 +81,10 @@
     {
       "date" : "2026-12-13",
       "dayOfWeek" : "Sunday",
-      "endTime" : "6 PM",
+      "endTime" : "1:30 PM",
       "eventName" : "The Union Exchange",
       "isPrivate" : false,
-      "startTime" : "3 PM",
+      "startTime" : "10:30 AM",
       "venueAddress" : "2022 New Town Rd, Monroe, NC  28110, United States",
       "venueCity" : "Monroe",
       "venueName" : "The Union Exchange"
@@ -92,10 +92,10 @@
     {
       "date" : "2026-12-13",
       "dayOfWeek" : "Sunday",
-      "endTime" : "1:30 PM",
+      "endTime" : "6 PM",
       "eventName" : "The Union Exchange",
       "isPrivate" : false,
-      "startTime" : "10:30 AM",
+      "startTime" : "3 PM",
       "venueAddress" : "2022 New Town Rd, Monroe, NC  28110, United States",
       "venueCity" : "Monroe",
       "venueName" : "The Union Exchange"
@@ -114,17 +114,6 @@
     {
       "date" : "2026-12-18",
       "dayOfWeek" : "Friday",
-      "endTime" : "5 PM",
-      "eventName" : "Charlotte Country Club",
-      "isPrivate" : false,
-      "startTime" : "2 PM",
-      "venueAddress" : "2465 Mecklenburg Ave, Charlotte, NC  28205, United States",
-      "venueCity" : "Charlotte",
-      "venueName" : "Charlotte Country Club"
-    },
-    {
-      "date" : "2026-12-18",
-      "dayOfWeek" : "Friday",
       "endTime" : "10 PM",
       "eventName" : "Treehouse Vineyards",
       "isPrivate" : false,
@@ -132,6 +121,17 @@
       "venueAddress" : "301 Bay St, Monroe, NC  28112, United States",
       "venueCity" : "Monroe",
       "venueName" : "Treehouse Vineyards"
+    },
+    {
+      "date" : "2026-12-18",
+      "dayOfWeek" : "Friday",
+      "endTime" : "5 PM",
+      "eventName" : "Charlotte Country Club",
+      "isPrivate" : false,
+      "startTime" : "2 PM",
+      "venueAddress" : "2465 Mecklenburg Ave, Charlotte, NC  28205, United States",
+      "venueCity" : "Charlotte",
+      "venueName" : "Charlotte Country Club"
     },
     {
       "date" : "2026-12-20",
