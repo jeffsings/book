@@ -1,17 +1,6 @@
 {
-  "generated" : "Nov 22, 2026 at 12:52 PM",
+  "generated" : "Nov 29, 2026 at 11:47 AM",
   "gigs" : [
-    {
-      "date" : "2026-11-27",
-      "dayOfWeek" : "Friday",
-      "endTime" : "5 PM",
-      "eventName" : "The Union Exchange",
-      "isPrivate" : false,
-      "startTime" : "2 PM",
-      "venueAddress" : "2022 New Town Rd, Monroe, NC  28110, United States",
-      "venueCity" : "Monroe",
-      "venueName" : "The Union Exchange"
-    },
     {
       "date" : "2026-12-04",
       "dayOfWeek" : "Friday",
@@ -48,10 +37,10 @@
     {
       "date" : "2026-12-06",
       "dayOfWeek" : "Sunday",
-      "endTime" : "6 PM",
+      "endTime" : "1:30 PM",
       "eventName" : "The Union Exchange",
       "isPrivate" : false,
-      "startTime" : "3 PM",
+      "startTime" : "10:30 AM",
       "venueAddress" : "2022 New Town Rd, Monroe, NC  28110, United States",
       "venueCity" : "Monroe",
       "venueName" : "The Union Exchange"
@@ -59,32 +48,10 @@
     {
       "date" : "2026-12-06",
       "dayOfWeek" : "Sunday",
-      "endTime" : "1:30 PM",
+      "endTime" : "6 PM",
       "eventName" : "The Union Exchange",
       "isPrivate" : false,
-      "startTime" : "10:30 AM",
-      "venueAddress" : "2022 New Town Rd, Monroe, NC  28110, United States",
-      "venueCity" : "Monroe",
-      "venueName" : "The Union Exchange"
-    },
-    {
-      "date" : "2026-12-12",
-      "dayOfWeek" : "Saturday",
-      "endTime" : "11 PM",
-      "eventName" : "Party at Baxter in Birkshire Heights",
-      "isPrivate" : false,
-      "startTime" : "7 PM",
-      "venueAddress" : "Tega Cay SC",
-      "venueCity" : "Tega Cay SC",
-      "venueName" : "Party at Baxter in Birkshire Heights"
-    },
-    {
-      "date" : "2026-12-13",
-      "dayOfWeek" : "Sunday",
-      "endTime" : "1:30 PM",
-      "eventName" : "The Union Exchange",
-      "isPrivate" : false,
-      "startTime" : "10:30 AM",
+      "startTime" : "3 PM",
       "venueAddress" : "2022 New Town Rd, Monroe, NC  28110, United States",
       "venueCity" : "Monroe",
       "venueName" : "The Union Exchange"
@@ -96,6 +63,17 @@
       "eventName" : "The Union Exchange",
       "isPrivate" : false,
       "startTime" : "3 PM",
+      "venueAddress" : "2022 New Town Rd, Monroe, NC  28110, United States",
+      "venueCity" : "Monroe",
+      "venueName" : "The Union Exchange"
+    },
+    {
+      "date" : "2026-12-13",
+      "dayOfWeek" : "Sunday",
+      "endTime" : "1:30 PM",
+      "eventName" : "The Union Exchange",
+      "isPrivate" : false,
+      "startTime" : "10:30 AM",
       "venueAddress" : "2022 New Town Rd, Monroe, NC  28110, United States",
       "venueCity" : "Monroe",
       "venueName" : "The Union Exchange"
@@ -165,6 +143,17 @@
       "venueAddress" : "2465 Mecklenburg Ave, Charlotte, NC  28205, United States",
       "venueCity" : "Charlotte",
       "venueName" : "Charlotte Country Club"
+    },
+    {
+      "date" : "2027-01-02",
+      "dayOfWeek" : "Saturday",
+      "endTime" : "10 PM",
+      "eventName" : "Private Event",
+      "isPrivate" : true,
+      "startTime" : "7 PM",
+      "venueAddress" : "",
+      "venueCity" : "",
+      "venueName" : "Diane Zile party"
     },
     {
       "date" : "2027-01-07",
