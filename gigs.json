@@ -1,5 +1,5 @@
 {
-  "generated" : "Dec 21, 2026 at 12:45 PM",
+  "generated" : "Dec 21, 2026 at 3:04 PM",
   "gigs" : [
     {
       "date" : "2026-12-23",
@@ -44,6 +44,17 @@
       "venueAddress" : "2068 Mary Hinson Ct, Fort Mill, SC  29715, United States",
       "venueCity" : "Fort Mill",
       "venueName" : "Harris Teeter #271 2068 Mary Hinson Ct"
+    },
+    {
+      "date" : "2027-01-23",
+      "dayOfWeek" : "Saturday",
+      "endTime" : "9 PM",
+      "eventName" : "Velvet Coupe Wine Bar",
+      "isPrivate" : false,
+      "startTime" : "6 PM",
+      "venueAddress" : "1175 Stonecrest Blvd, Tega Cay SC",
+      "venueCity" : "Tega Cay SC",
+      "venueName" : "Velvet Coupe Wine Bar"
     },
     {
       "date" : "2027-01-27",
@@ -101,6 +112,17 @@
       "venueName" : "Harris-Teeter #11 15007 John J Delaney Dr"
     },
     {
+      "date" : "2027-02-20",
+      "dayOfWeek" : "Saturday",
+      "endTime" : "9 PM",
+      "eventName" : "Velvet Coupe Wine Bar",
+      "isPrivate" : false,
+      "startTime" : "6 PM",
+      "venueAddress" : "1175 Stonecrest Blvd, Tega Cay SC",
+      "venueCity" : "Tega Cay SC",
+      "venueName" : "Velvet Coupe Wine Bar"
+    },
+    {
       "date" : "2027-02-25",
       "dayOfWeek" : "Thursday",
       "endTime" : "8 PM",
@@ -132,6 +154,28 @@
       "venueAddress" : "222 N Main St, Monroe, NC  28112, United States",
       "venueCity" : "Monroe",
       "venueName" : "Americana Beer Company"
+    },
+    {
+      "date" : "2027-03-20",
+      "dayOfWeek" : "Saturday",
+      "endTime" : "9 PM",
+      "eventName" : "Velvet Coupe Wine Bar",
+      "isPrivate" : false,
+      "startTime" : "6 PM",
+      "venueAddress" : "1175 Stonecrest Blvd, Tega Cay SC",
+      "venueCity" : "Tega Cay SC",
+      "venueName" : "Velvet Coupe Wine Bar"
+    },
+    {
+      "date" : "2027-04-17",
+      "dayOfWeek" : "Saturday",
+      "endTime" : "9 PM",
+      "eventName" : "Velvet Coupe Wine Bar",
+      "isPrivate" : false,
+      "startTime" : "6 PM",
+      "venueAddress" : "1175 Stonecrest Blvd, Tega Cay SC",
+      "venueCity" : "Tega Cay SC",
+      "venueName" : "Velvet Coupe Wine Bar"
     },
     {
       "date" : "2027-04-24",
