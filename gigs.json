@@ -1,138 +1,6 @@
 {
-  "generated" : "Nov 29, 2026 at 11:47 AM",
+  "generated" : "Dec 21, 2026 at 12:45 PM",
   "gigs" : [
-    {
-      "date" : "2026-12-04",
-      "dayOfWeek" : "Friday",
-      "endTime" : "10 PM",
-      "eventName" : "Treehouse Vineyards",
-      "isPrivate" : false,
-      "startTime" : "7 PM",
-      "venueAddress" : "301 Bay St, Monroe, NC  28112, United States",
-      "venueCity" : "Monroe",
-      "venueName" : "Treehouse Vineyards"
-    },
-    {
-      "date" : "2026-12-05",
-      "dayOfWeek" : "Saturday",
-      "endTime" : "1:30 PM",
-      "eventName" : "The Union Exchange",
-      "isPrivate" : false,
-      "startTime" : "10:30 AM",
-      "venueAddress" : "2022 New Town Rd, Monroe, NC  28110, United States",
-      "venueCity" : "Monroe",
-      "venueName" : "The Union Exchange"
-    },
-    {
-      "date" : "2026-12-05",
-      "dayOfWeek" : "Saturday",
-      "endTime" : "9 PM",
-      "eventName" : "Private Event",
-      "isPrivate" : true,
-      "startTime" : "5 PM",
-      "venueAddress" : "",
-      "venueCity" : "",
-      "venueName" : "Grace Chesney Powers party"
-    },
-    {
-      "date" : "2026-12-06",
-      "dayOfWeek" : "Sunday",
-      "endTime" : "1:30 PM",
-      "eventName" : "The Union Exchange",
-      "isPrivate" : false,
-      "startTime" : "10:30 AM",
-      "venueAddress" : "2022 New Town Rd, Monroe, NC  28110, United States",
-      "venueCity" : "Monroe",
-      "venueName" : "The Union Exchange"
-    },
-    {
-      "date" : "2026-12-06",
-      "dayOfWeek" : "Sunday",
-      "endTime" : "6 PM",
-      "eventName" : "The Union Exchange",
-      "isPrivate" : false,
-      "startTime" : "3 PM",
-      "venueAddress" : "2022 New Town Rd, Monroe, NC  28110, United States",
-      "venueCity" : "Monroe",
-      "venueName" : "The Union Exchange"
-    },
-    {
-      "date" : "2026-12-13",
-      "dayOfWeek" : "Sunday",
-      "endTime" : "6 PM",
-      "eventName" : "The Union Exchange",
-      "isPrivate" : false,
-      "startTime" : "3 PM",
-      "venueAddress" : "2022 New Town Rd, Monroe, NC  28110, United States",
-      "venueCity" : "Monroe",
-      "venueName" : "The Union Exchange"
-    },
-    {
-      "date" : "2026-12-13",
-      "dayOfWeek" : "Sunday",
-      "endTime" : "1:30 PM",
-      "eventName" : "The Union Exchange",
-      "isPrivate" : false,
-      "startTime" : "10:30 AM",
-      "venueAddress" : "2022 New Town Rd, Monroe, NC  28110, United States",
-      "venueCity" : "Monroe",
-      "venueName" : "The Union Exchange"
-    },
-    {
-      "date" : "2026-12-17",
-      "dayOfWeek" : "Thursday",
-      "endTime" : "8:05 PM",
-      "eventName" : "Harris-Teeter Weddington",
-      "isPrivate" : false,
-      "startTime" : "5 PM",
-      "venueAddress" : "5920 Weddington Rd",
-      "venueCity" : "Charlotte NC",
-      "venueName" : "Harris-Teeter Weddington"
-    },
-    {
-      "date" : "2026-12-18",
-      "dayOfWeek" : "Friday",
-      "endTime" : "10 PM",
-      "eventName" : "Treehouse Vineyards",
-      "isPrivate" : false,
-      "startTime" : "7 PM",
-      "venueAddress" : "301 Bay St, Monroe, NC  28112, United States",
-      "venueCity" : "Monroe",
-      "venueName" : "Treehouse Vineyards"
-    },
-    {
-      "date" : "2026-12-18",
-      "dayOfWeek" : "Friday",
-      "endTime" : "5 PM",
-      "eventName" : "Charlotte Country Club",
-      "isPrivate" : false,
-      "startTime" : "2 PM",
-      "venueAddress" : "2465 Mecklenburg Ave, Charlotte, NC  28205, United States",
-      "venueCity" : "Charlotte",
-      "venueName" : "Charlotte Country Club"
-    },
-    {
-      "date" : "2026-12-20",
-      "dayOfWeek" : "Sunday",
-      "endTime" : "1:30 PM",
-      "eventName" : "The Union Exchange",
-      "isPrivate" : false,
-      "startTime" : "10:30 AM",
-      "venueAddress" : "2022 New Town Rd, Monroe, NC  28110, United States",
-      "venueCity" : "Monroe",
-      "venueName" : "The Union Exchange"
-    },
-    {
-      "date" : "2026-12-20",
-      "dayOfWeek" : "Sunday",
-      "endTime" : "6 PM",
-      "eventName" : "The Union Exchange",
-      "isPrivate" : false,
-      "startTime" : "3 PM",
-      "venueAddress" : "2022 New Town Rd, Monroe, NC  28110, United States",
-      "venueCity" : "Monroe",
-      "venueName" : "The Union Exchange"
-    },
     {
       "date" : "2026-12-23",
       "dayOfWeek" : "Wednesday",
@@ -159,78 +27,100 @@
       "date" : "2027-01-07",
       "dayOfWeek" : "Thursday",
       "endTime" : "8:05 PM",
-      "eventName" : "Harris Teeter 2717 South Blvd",
+      "eventName" : "Harris Teeter #305 2717 South Blvd",
       "isPrivate" : false,
       "startTime" : "5 PM",
       "venueAddress" : "2717 South Blvd, Charlotte, NC  28209, United States",
       "venueCity" : "Charlotte",
-      "venueName" : "Harris Teeter 2717 South Blvd"
+      "venueName" : "Harris Teeter #305 2717 South Blvd"
     },
     {
       "date" : "2027-01-14",
       "dayOfWeek" : "Thursday",
       "endTime" : "8:05 PM",
-      "eventName" : "Harris Teeter 2068 Mary Hinson Ct",
+      "eventName" : "Harris Teeter #271 2068 Mary Hinson Ct",
       "isPrivate" : false,
-      "startTime" : "5:30 PM",
+      "startTime" : "5 PM",
       "venueAddress" : "2068 Mary Hinson Ct, Fort Mill, SC  29715, United States",
       "venueCity" : "Fort Mill",
-      "venueName" : "Harris Teeter 2068 Mary Hinson Ct"
+      "venueName" : "Harris Teeter #271 2068 Mary Hinson Ct"
+    },
+    {
+      "date" : "2027-01-27",
+      "dayOfWeek" : "Wednesday",
+      "endTime" : "3:30 PM",
+      "eventName" : "Wellmore of Tega Cay",
+      "isPrivate" : false,
+      "startTime" : "2 PM",
+      "venueAddress" : "111 Wellmore Dr",
+      "venueCity" : "Tega Cay, SC",
+      "venueName" : "Wellmore of Tega Cay"
     },
     {
       "date" : "2027-01-28",
       "dayOfWeek" : "Thursday",
       "endTime" : "8:15 PM",
-      "eventName" : "Harris-Teeter Waverly",
+      "eventName" : "Harris-Teeter #440 Waverly",
       "isPrivate" : false,
       "startTime" : "5 PM",
       "venueAddress" : "11135 Golf Links Dr N",
       "venueCity" : "Charlotte NC",
-      "venueName" : "Harris-Teeter Waverly"
+      "venueName" : "Harris-Teeter #440 Waverly"
+    },
+    {
+      "date" : "2027-01-30",
+      "dayOfWeek" : "Saturday",
+      "endTime" : "9 PM",
+      "eventName" : "The Peninsula Club",
+      "isPrivate" : false,
+      "startTime" : "6 PM",
+      "venueAddress" : "19101 Peninsula Club Dr, Cornelius, NC  28031, United States, Cornelius",
+      "venueCity" : "Cornelius",
+      "venueName" : "The Peninsula Club"
     },
     {
       "date" : "2027-02-11",
       "dayOfWeek" : "Thursday",
       "endTime" : "8 PM",
-      "eventName" : "Harris Teeter 2068 Mary Hinson Ct",
+      "eventName" : "Harris-Teeter #271 2068 Mary Hinson Ct",
       "isPrivate" : false,
       "startTime" : "5 PM",
       "venueAddress" : "2068 Mary Hinson Ct, Fort Mill, SC  29715, United States",
       "venueCity" : "Fort Mill",
-      "venueName" : "Harris Teeter 2068 Mary Hinson Ct"
+      "venueName" : "Harris-Teeter #271 2068 Mary Hinson Ct"
     },
     {
       "date" : "2027-02-18",
       "dayOfWeek" : "Thursday",
       "endTime" : "8 PM",
-      "eventName" : "15007 John J Delaney Dr",
+      "eventName" : "Harris-Teeter #11 15007 John J Delaney Dr",
       "isPrivate" : false,
       "startTime" : "5 PM",
       "venueAddress" : "15007 John J Delaney Dr, Charlotte, NC  28277, United States",
       "venueCity" : "Charlotte",
-      "venueName" : "15007 John J Delaney Dr"
+      "venueName" : "Harris-Teeter #11 15007 John J Delaney Dr"
     },
     {
       "date" : "2027-02-25",
       "dayOfWeek" : "Thursday",
       "endTime" : "8 PM",
-      "eventName" : "Harris-Teeter Waverly",
+      "eventName" : "Harris-Teeter #440 Waverly",
       "isPrivate" : false,
       "startTime" : "5 PM",
       "venueAddress" : "11135 Golf Links Dr N",
       "venueCity" : "Charlotte NC",
-      "venueName" : "Harris-Teeter Waverly"
+      "venueName" : "Harris-Teeter #440 Waverly"
     },
     {
       "date" : "2027-03-04",
       "dayOfWeek" : "Thursday",
       "endTime" : "8:05 PM",
-      "eventName" : "Harris-Teeter Waxhaw",
+      "eventName" : "Harris-Teeter #182 Waxhaw",
       "isPrivate" : false,
       "startTime" : "5 PM",
       "venueAddress" : "8157 Kensington Dr",
       "venueCity" : "waxhaw, nc ",
-      "venueName" : "Harris-Teeter Waxhaw"
+      "venueName" : "Harris-Teeter #182 Waxhaw"
     },
     {
       "date" : "2027-03-06",
@@ -264,6 +154,17 @@
       "venueAddress" : "222 N Main St, Monroe, NC  28112, United States",
       "venueCity" : "Monroe",
       "venueName" : "Americana Beer Company"
+    },
+    {
+      "date" : "2027-06-24",
+      "dayOfWeek" : "Thursday",
+      "endTime" : "9 PM",
+      "eventName" : "The Peninsula Club",
+      "isPrivate" : false,
+      "startTime" : "6 PM",
+      "venueAddress" : "19101 Peninsula Club Dr, Cornelius, NC  28031, United States, Cornelius",
+      "venueCity" : "Cornelius",
+      "venueName" : "The Peninsula Club"
     },
     {
       "date" : "2027-06-25",
